@@ -1,0 +1,16 @@
+.button:hover {
+   background-color: #b30000;
+}
+.button:active {
+   background-color: #003d80;
+}
+.input:focus {
+   border-color: #007bff;
+}
+.list_item:nth-child(odd) {
+   background-color: #e38383;
+}
+
+.list_item:nth-child(odd):nth-child(even) {
+   background-color: #ff0000;
+}

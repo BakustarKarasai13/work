@@ -1,0 +1,19 @@
+.inline-to-block {
+   display: block;
+}
+.block-to-inline {
+   display: inline;
+}
+.container3 {
+   display: block;
+   text-align: center;
+   margin: auto;
+}
+.inline-block {
+   display: inline-block;
+   text-align: center;
+   margin: auto;
+}
+
+
+
